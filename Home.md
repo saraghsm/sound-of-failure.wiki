@@ -1,3 +1,1 @@
-# How to use Git
-
-TBC
+Welcome to wiki pages of **Sound Of Failure** project!
