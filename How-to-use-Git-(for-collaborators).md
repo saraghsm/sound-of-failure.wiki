@@ -22,7 +22,7 @@
 4. **Submit a pull request:** Now the changes are in your fork, but you want to suggest them as updates to the main repository of the project. To do this, you submit a pull request. 
 
     1. Navigate to your forked repo page (https://github.com/[YOUR_USER_NAME]/sound-of-failure). You should see the branch you just pushed up, in a yellow bar at the top of the page, and there should be a `Compare & pull request` button. Alternatively, from the drop-down `Branch: [a-branch-name]` menu you can select the branch you just pushed up, and then you will have a `Pull request` and a `Compare` button on the right hand side.
-    2. When you click on `Compare & pull request`, you will be taken to the `Open a pull request` page. You can write a brief description of what you have changed. Then click on the `Reviewers` tab and select whoever is the "Merge Master”, and then click on `Create pull request`.
+    2. When you click on `Compare & pull request`, you will be taken to the `Open a pull request` page. You can write a brief description of what you have changed. Then click on the `Reviewers` tab and select whoever has the code ownership or must review the code, and then click on `Create pull request`.
 
 5. Alternative to step (4): You can navigate to your forked repo page (https://github.com/[YOUR_USER_NAME]/sound-of-failure), click on `Pull requests` and click on the `New pull request` button to begin the pull request. You should choose your fork ([YOUR_USER_NAME]/sound-of-failure) as the `base` and the original repository (saraghsm/sound-of-failure) as the `head`. Then continue as step 4.
 
