@@ -41,4 +41,7 @@
 ## Solving conflicts
 
 TBC
- 
+
+![Source: Colin Williams, NEON](https://user-images.githubusercontent.com/76955800/111358522-b843ec00-868a-11eb-8e18-080a2bffd8d5.png) 
+
+Image Source: Colin Williams, NEON
