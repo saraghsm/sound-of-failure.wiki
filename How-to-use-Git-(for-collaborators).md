@@ -37,6 +37,7 @@
 * `git log` : Show all commits in the history of current branch
 * `git log branchB..branchA` : Show the commits on branchA that are not on branchB
 * `git diff branchB...branchA` : Show the diff of what is in branchA that is not in branchB
+* `git stash` and `git stash pop`: See [this](https://www.atlassian.com/git/tutorials/saving-changes/git-stash) for example
 
 ## Solving conflicts
 
