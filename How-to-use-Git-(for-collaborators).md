@@ -39,10 +39,6 @@
 * `git diff branchB...branchA` : Show the diff of what is in branchA that is not in branchB
 * `git stash` and `git stash pop`: See [this](https://www.atlassian.com/git/tutorials/saving-changes/git-stash) for example
 
-## Solving conflicts
-
-TBC
-
 ![Source: Colin Williams, NEON](https://user-images.githubusercontent.com/76955800/111358522-b843ec00-868a-11eb-8e18-080a2bffd8d5.png) 
 
 Image Source: Colin Williams, NEON
